@@ -1,0 +1,8 @@
+Django<7,>=5.2
+psutil>=6
+
+[celery]
+celery>=5.3
+
+[redis]
+redis>=5
