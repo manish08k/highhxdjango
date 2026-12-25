@@ -8,7 +8,7 @@ HIGHHX Django adds a staff-only observability console to your existing Django pr
 
 ## Dashboard preview
 
-![Monitoring dashboard showing request traffic, latency percentiles and HTTP response charts](docs/dashboard.png)
+![Monitoring dashboard showing request traffic, latency percentiles and HTTP response charts](https://raw.githubusercontent.com/manish08k/highhxdjango/main/docs/dashboard.png)
 
 *Actual local load-test screenshot from the earlier Request Insights v8 interface, the predecessor to HIGHHX Django. The displayed 23,838 requests are local test traffic, not a production benchmark.*
 
